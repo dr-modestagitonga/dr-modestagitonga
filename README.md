@@ -14,6 +14,23 @@ My interest began at the Olkaria I geothermal power station, where I spent six y
 | **Does a finer bore finish justify the extra machining time for bronze bushings?** | Replicated sliding tests, clearance growth measurements and surface micrographs | 2018 |
 | **Over what frequency range can a low-cost MEMS accelerometer be trusted?** | Side-by-side comparison with a calibrated reference on the same bearing housing | 2025 |
 
+## Code projects
+
+Ten tested Python projects from my research areas. Their examples use simulated data.
+
+| Project | What it does |
+|---|---|
+| [leakage-safe-bearing-ai](https://github.com/dr-modestagitonga/leakage-safe-bearing-ai) | Tests whether AI bearing diagnosis still works on bearings it has never seen |
+| [bearing-envelope-diagnostics](https://github.com/dr-modestagitonga/bearing-envelope-diagnostics) | Finds which part of a bearing is damaged from its vibration |
+| [angular-resampling-toolkit](https://github.com/dr-modestagitonga/angular-resampling-toolkit) | Tracks a fault while shaft speed changes |
+| [stepped-shaft-fatigue](https://github.com/dr-modestagitonga/stepped-shaft-fatigue) | Follows a load history through to fatigue life |
+| [shaft-deflection-supports](https://github.com/dr-modestagitonga/shaft-deflection-supports) | Separates true bending from support movement |
+| [load-adjusted-vibration-alarms](https://github.com/dr-modestagitonga/load-adjusted-vibration-alarms) | Compares load-adjusted alarms with fixed limits |
+| [mems-accelerometer-validation](https://github.com/dr-modestagitonga/mems-accelerometer-validation) | Finds the range where a low-cost sensor can be trusted |
+| [bushing-wear-analysis](https://github.com/dr-modestagitonga/bushing-wear-analysis) | Decides whether a finer bore finish pays for itself |
+| [centrifugal-pump-performance](https://github.com/dr-modestagitonga/centrifugal-pump-performance) | Turns test readings into head, efficiency and best point |
+| [weibull-bearing-life](https://github.com/dr-modestagitonga/weibull-bearing-life) | Estimates bearing life when some units are still running |
+
 ## Earlier work
 
 - **Shaft fatigue (PhD, University of Pretoria, 2011–2015):** how shoulder geometry influences crack initiation under variable-amplitude bending, using finite element models checked against strain gauges.
@@ -34,4 +51,4 @@ Certified Reliability Engineer (ASQ) · Certified Maintenance & Reliability Prof
 
 I teach advanced machine design and supervise MSc and PhD research on fatigue, bearing diagnostics and experimental mechanics.
 
-**Connect:** [LinkedIn](https://www.linkedin.com/in/dr-modesta-nkatha-b49b52457/)
+**Connect:** [ORCID](https://orcid.org/0009-0000-1687-0674) · [LinkedIn](https://www.linkedin.com/in/dr-modesta-nkatha-b49b52457/)
