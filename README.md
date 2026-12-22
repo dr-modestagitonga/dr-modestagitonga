@@ -51,4 +51,4 @@ Certified Reliability Engineer (ASQ) · Certified Maintenance & Reliability Prof
 
 I teach advanced machine design and supervise MSc and PhD research on fatigue, bearing diagnostics and experimental mechanics.
 
-**Connect:** [ORCID](https://orcid.org/0009-0000-1687-0674) · [LinkedIn](https://www.linkedin.com/in/dr-modesta-nkatha-b49b52457/)
+**Connect:** [ORCID](https://orcid.org/0009-0000-1687-0674) · [Figshare](https://figshare.com/authors/Modesta_Gitonga/26930605) · [LinkedIn](https://www.linkedin.com/in/dr-modesta-nkatha-b49b52457/)
