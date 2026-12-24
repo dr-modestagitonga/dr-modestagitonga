@@ -2,6 +2,8 @@
 
 **Senior Lecturer in Mechanical Engineering, JKUAT** · Juja, Kenya
 
+**[Portfolio](https://dr-modestagitonga.github.io/)** · [Résumé (PDF)](https://dr-modestagitonga.github.io/Dr_Modesta_Gitonga_Resume.pdf)
+
 I study why shafts and bearings fail, and how to detect the damage early.
 
 My interest began at the Olkaria I geothermal power station, where I spent six years working on turbine auxiliaries and cooling water pumps. It led to an MSc on bearing fault detection, a PhD on shaft fatigue, and my current research on turbine bearings.
@@ -13,6 +15,16 @@ My interest began at the Olkaria I geothermal power station, where I spent six y
 | **Can load-adjusted vibration trends warn of turbine bearing damage earlier than fixed alarm limits?** | Vibration baselines across stable load ranges, checked against inspection findings | 2020 |
 | **Does a finer bore finish justify the extra machining time for bronze bushings?** | Replicated sliding tests, clearance growth measurements and surface micrographs | 2018 |
 | **Over what frequency range can a low-cost MEMS accelerometer be trusted?** | Side-by-side comparison with a calibrated reference on the same bearing housing | 2025 |
+
+## Papers
+
+Three preprints from December 2026, free to read and not yet peer reviewed.
+
+| Paper | DOI |
+|---|---|
+| Rolling-bearing fault diagnosis on bearings never seen in training | [10.6084/m9.figshare.35466766](https://doi.org/10.6084/m9.figshare.35466766) |
+| Fatigue life of stepped shafts with circular, elliptical and superelliptical shoulder fillets | [10.6084/m9.figshare.35466838](https://doi.org/10.6084/m9.figshare.35466838) |
+| Detecting wear in steam turbine journal bearings | [10.6084/m9.figshare.35466931](https://doi.org/10.6084/m9.figshare.35466931) |
 
 ## Code projects
 
@@ -51,4 +63,4 @@ Certified Reliability Engineer (ASQ) · Certified Maintenance & Reliability Prof
 
 I teach advanced machine design and supervise MSc and PhD research on fatigue, bearing diagnostics and experimental mechanics.
 
-**Connect:** [ORCID](https://orcid.org/0009-0000-1687-0674) · [Figshare](https://figshare.com/authors/Modesta_Gitonga/26930605) · [LinkedIn](https://www.linkedin.com/in/dr-modesta-nkatha-b49b52457/)
+**Connect:** [Portfolio](https://dr-modestagitonga.github.io/) · [ORCID](https://orcid.org/0009-0000-1687-0674) · [Figshare](https://figshare.com/authors/Modesta_Gitonga/26930605) · [LinkedIn](https://www.linkedin.com/in/dr-modesta-nkatha-b49b52457/)
