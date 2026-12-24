@@ -1,4 +1,4 @@
-# Dr. Modesta Nkatha Gitonga
+# Dr. Modesta Gitonga
 
 **Senior Lecturer in Mechanical Engineering, JKUAT** · Juja, Kenya
 
